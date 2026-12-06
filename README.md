@@ -7,7 +7,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
-An experimental Windows/Python project exploring screen streaming and terminal-control concepts using a relay server. It is an unfinished learning prototype, **not** a production remote-support application.
+An experimental Windows/Python project exploring screen streaming and terminal-control concepts using a relay server. 
 
 > [!CAUTION]
 > The code includes screen capture, remote command execution, file transfer, registry startup persistence, and sandbox-detection behavior. It is not designed as a consent-first support tool. Do not run it on devices or networks without explicit authorization, and do not expose it to the public internet.
