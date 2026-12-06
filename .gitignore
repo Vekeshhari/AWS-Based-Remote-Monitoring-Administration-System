@@ -1,0 +1,24 @@
+# Secrets
+secrets/
+*.pem
+*.key
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and distribution outputs
+build/
+dist/
+*.exe
+*.dll
+*.spec
+
+# Logs and downloaded data
+*.log
+Downloads/
+
